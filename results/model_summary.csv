@@ -1,0 +1,4 @@
+Model,Architecture,Backend,Model_Size_MB,Accuracy,Classes,Output_Type,Avg_Time_ms,Min_Time_ms,Max_Time_ms,Frames_Under_30ms,Total_Frames,Avg_Compression_Ratio,Avg_RLE_Entries_Frame
+YOLO11n-seg,Single-stage instance seg,CoreML,5.9,29.7% mask mAP,80 COCO,Per-instance mask,60.4,18.0,1371.8,590,2424,6270.9,15815.0
+YOLO11l-seg,Single-stage instance seg,CoreML,53.1,43.2% mask mAP,80 COCO,Per-instance mask,112.7,47.1,737.3,0,2424,4724.0,18535.0
+LRASPP-MobileNetV3,Lite R-ASPP semantic seg,CoreML,14.2,57.9% mIoU,21 VOC,Per-pixel class map,48.0,39.5,374.8,0,2424,4237.4,21693.0
